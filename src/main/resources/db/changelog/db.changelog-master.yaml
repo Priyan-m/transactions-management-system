@@ -1,0 +1,8 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1
+      author: priyan
+      changes:
+        - sqlFile:
+            path: sql/create_transactions.sql
+            relativeToChangeLogFile: true
